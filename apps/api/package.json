@@ -1,0 +1,1 @@
+{"name":"@tutoring/api","private":true,"scripts":{"seed":"node src/seed.ts","start":"node src/server.ts","test":"node --test test/domain.test.ts test/integration.test.ts"},"type":"module","version":"0.1.0"}

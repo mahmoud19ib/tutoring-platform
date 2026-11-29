@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">منصة الدروس</string>
+    <string name="title_activity_main">منصة الدروس</string>
+    <string name="package_name">com.tutoringplatform.app</string>
+    <string name="custom_url_scheme">com.tutoringplatform.app</string>
+</resources>
